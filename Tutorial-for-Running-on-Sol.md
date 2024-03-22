@@ -3,7 +3,7 @@
 
 Before you connect to login to Sol server, make sure you have already connected to the ASU vpn with Cisco Secure Client. Following the instructions from the link to setup Cisco Secure Client.
 
-Detailed Start Link: https://getprotected.asu.edu/services/identity-and-access-management/secure-network-access
+[Detailed Start Guide](https://getprotected.asu.edu/services/identity-and-access-management/secure-network-access)
 
 2. ## Login to Sol server with the Web Portal or SSH
 
