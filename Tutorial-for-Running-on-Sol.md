@@ -16,7 +16,7 @@ https://asurc.atlassian.net/wiki/spaces/RC/pages/677478401/Connecting+to+the+Sup
 
 Detailed instructions: https://asurc.atlassian.net/wiki/spaces/RC/pages/1643905025/Connecting+to+the+Supercomputer+with+SSH
 
-3. ## Environment Setup
+3. ## Environment setup
 
 While we normally use conda to set up the environment with a YAML file, here we need to use mamba as the environment manager to set up. 
 
