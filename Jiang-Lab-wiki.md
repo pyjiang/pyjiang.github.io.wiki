@@ -6,3 +6,4 @@ Welcome to the Jiang Lab wiki!
 | ----------- | ----------- | ----------- |
 | 03/22/2024  | Pengyao      | JC |
 | 04/05/2024  | Tianyu       | Research Update | 
+| 04/19/2024  | Shreya and Amanda       | [Journal Club](https://www.embopress.org/doi/full/10.1038/s44320-024-00030-z) | 
