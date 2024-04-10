@@ -73,7 +73,7 @@ There are two ways to run your code:
   #SBATCH -N 1 --mem=4G                    # number of nodes and memeory
   #SBATCH -t 0-03:00:00                    # time in d-hh:mm:ss
   #SBATCH -p general                       # partition
-  #SBATCH -q public
+  #SBATCH -q public                        # QOS
   #SBATCH --gres=gpu:2                     # Request one GPUs
   #SBATCH -o <filename to save output>     # file to save job's STDOUT (%j = JobId)
   #SBATCH -e <filename to save error>      # file to save job's STDERR (%j = JobId)
