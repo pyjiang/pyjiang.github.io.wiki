@@ -14,11 +14,11 @@ Before you connect to login to Sol server, make sure you have already connected 
 
 3. ## Login to Sol server with the Web Portal or SSH
 
-### Web Portal is friendly for new user to virtually see the job processing, file storage and etc.: 
+Web Portal is friendly for new user to virtually see the job processing, file storage and etc.: 
 
 [Web Portal Sol Connection](https://asurc.atlassian.net/wiki/spaces/RC/pages/677478401/Connecting+to+the+Supercomputer+with+the+Web+Portal)
 
-### SSH is the most versatile method, we can directly connect to Sol supercomputers by running the command on prompt: 
+SSH is the most versatile method, we can directly connect to Sol supercomputers by running the command on prompt: 
 `ssh ASURITE@login.sol.rc.asu.edu`, where ASURITE means your ASU ID.
 
 [Prompt Sol Connection](https://asurc.atlassian.net/wiki/spaces/RC/pages/1643905025/Connecting+to+the+Supercomputer+with+SSH)
@@ -39,7 +39,7 @@ After setup, you can use `resource activate <envname>` and `resource deactivate`
 
 5. ## Running code
 
-### NEVER EVER RUN YOUR COMMAND ON LOGIN SESSION!!!!!!
+**NEVER EVER RUN YOUR COMMAND ON LOGIN SESSION!!!!!!**
 
 It might cause the server portal to be messy and stuck and affect others’ process. 
 
