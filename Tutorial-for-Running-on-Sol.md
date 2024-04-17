@@ -1,4 +1,3 @@
-# Tutorial for Running on Sol
 1. ## Get an Account on the ASU Supercomputers
 [How to request an account for using Sol Supercomputer](https://cores.research.asu.edu/research-computing/get-started/create-an-account?check_logged_in=1)
 
