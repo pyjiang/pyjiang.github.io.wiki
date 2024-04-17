@@ -11,6 +11,7 @@ Before you connect to login to Sol server, make sure you have already connected 
 
 [Detailed Start Guide](https://getprotected.asu.edu/services/identity-and-access-management/secure-network-access)
 
+Note: Only need this when you are not connected to ASU Internet (off-campus). 
 Once you launch the Cisco AnyConnect Secure Mobility Client, you will be prompted with the following window:
 ![image](https://github.com/pyjiang/pyjiang.github.io/assets/70619095/5501b235-5c2f-45a7-83b8-faea9b3ff788)
 
