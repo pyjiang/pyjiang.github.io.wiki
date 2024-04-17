@@ -1,5 +1,12 @@
 Welcome to Jiang Lab wiki!
 
-You can find the current lab meeting schedule [here](https://github.com/pyjiang/pyjiang.github.io/wiki/Jiang-Lab-meeting-schedule).
+## For newcomers:
+- We have a lab-wide Dropbox folder to share important documentation (mostly wet lab). Please contact Corrine to get (read) access. 
+- We have a lab Google calendar and an email list. Please contact Valeria to get access.
+- We use Slack for most of our daily communication. Please contact Pengyao to add to our Slack channel. 
 
-For research computing using SOL cluster, please read this [tutorial](https://github.com/pyjiang/pyjiang.github.io/wiki/Tutorial-for-Running-on-Sol) before you start. 
+## Lab info on the wiki:
+
+- You can find the current lab meeting schedule [here](https://github.com/pyjiang/pyjiang.github.io/wiki/Jiang-Lab-meeting-schedule).
+
+- For research computing using SOL cluster, please read this [tutorial](https://github.com/pyjiang/pyjiang.github.io/wiki/Tutorial-for-Running-on-Sol) before you start. 
