@@ -38,11 +38,11 @@ Students and student resources such as the Library can continue to use the curre
 
 **The third box is used to enter a second authentication factor.**
 
-* Type **push **into the box to receive a Duo push notification from the Duo app on your smartphone, then click "OK". After you confirm the Duo push notification on your smartphone, you will be logged into the ASU 2FA VPN.
+* Type **push**into the box to receive a Duo push notification from the Duo app on your smartphone, then click "OK". After you confirm the Duo push notification on your smartphone, you will be logged into the ASU 2FA VPN.
 
-* Type **phone **into the box to receive a Duo phone call notification, then click “OK”. When you receive the phone call, just follow the automated instructions and you will be logged into the ASU 2FA VPN.
+* Type **phone** into the box to receive a Duo phone call notification, then click “OK”. When you receive the phone call, just follow the automated instructions and you will be logged into the ASU 2FA VPN.
 
-* Type **sms **into the box to receive a code via text message, then click "OK". If you enter sms, a code will be sent to you and the Cisco AnyConnect authentication box will appear again.  Re-enter your ASURITE ID, password, and in the third box enter the passcode you received from the Duo sms message to log into the ASU 2FA VPN.
+* Type **sms** into the box to receive a code via text message, then click "OK". If you enter sms, a code will be sent to you and the Cisco AnyConnect authentication box will appear again.  Re-enter your ASURITE ID, password, and in the third box enter the passcode you received from the Duo sms message to log into the ASU 2FA VPN.
 
 * Enter a **Duo Passcode**. You can obtain a Duo passcode by starting the Duo app on your smartphone, clicking on the "key" button associated with your Arizona State University Duo account and then typing in the displayed code into the authentication factor field. This option does not require a cell or internet connection. The Duo app generates the code when you push the "key" button in the Duo app (red box in the image below). The second image below shows where you type this Duo passcode into the authentication factor dialog box.
 Note that for security reasons, you will see dots when typing in both your **ASURITE Password** and **authentication factor** selection (push, phone, sms or Duo passcode) and the actual push, phone, sms or Duo passcode you use to authenticate with.
@@ -154,7 +154,35 @@ If you want to kill a job process, you can use `scancel <jobid>` to do it
 **Time tip: you can type `time` before your desired command to check the process time for completing the command seeing the performance of the code.**
 
 6. ## Recover files
-https://asurc.atlassian.net/wiki/spaces/RC/pages/1838907393/Recovering+files+from+HOME
+To track the old version of your workspace, you could use `.snapshot` command. 
+After logging in your account, you could type `cd .snapshot`, and the directory will be led to the history files containing old versions of your workspace with different date. 
 
-7. ## Jupyter environment setup
+```
+[wdizon@login01:~]$ cd ~/.snapshot
+[wdizon@login01:~/.snapshot]$ ls
+ScheduleName_duration_2023-06-16_12:00/  ScheduleName_duration_2023-06-30_12:00/
+ScheduleName_duration_2023-06-17_12:00/  ScheduleName_duration_2023-07-01_12:00/
+ScheduleName_duration_2023-06-18_12:00/  ScheduleName_duration_2023-07-02_12:00/
+ScheduleName_duration_2023-06-19_12:00/  ScheduleName_duration_2023-07-03_12:00/
+ScheduleName_duration_2023-06-20_12:00/  ScheduleName_duration_2023-07-04_12:00/
+ScheduleName_duration_2023-06-21_12:00/  ScheduleName_duration_2023-07-05_12:00/
+ScheduleName_duration_2023-06-22_12:00/  ScheduleName_duration_2023-07-06_12:00/
+ScheduleName_duration_2023-06-23_12:00/  ScheduleName_duration_2023-07-07_12:00/
+ScheduleName_duration_2023-06-24_12:00/  ScheduleName_duration_2023-07-08_12:00/
+ScheduleName_duration_2023-06-25_12:00/  ScheduleName_duration_2023-07-09_12:00/
+ScheduleName_duration_2023-06-26_12:00/  ScheduleName_duration_2023-07-10_12:00/
+ScheduleName_duration_2023-06-27_12:00/  ScheduleName_duration_2023-07-11_12:00/
+ScheduleName_duration_2023-06-28_12:00/  ScheduleName_duration_2023-07-12_12:00/
+ScheduleName_duration_2023-06-29_12:00/  ScheduleName_duration_2023-07-13_12:00/
+```
+**However**, while it is possible to interact with these files in their current location under .snapshot, it is not recommended to do so. Instead, identify the files you wish to recover (using either command line tools like above, or SFTP/SCP tools like Filezilla or Cyberduck), to copy these files back to your $HOME in a new location.
+
+```
+[wdizon@login01:~/.snapshot/ScheduleName_duration_2023-07-07_12:00]$ cp -v usage_compare ~/usage_compare.recovered
+'usage_compare' -> '/home/wdizon/usage_compare.recovered'
+```
+[More information about files recovery](https://asurc.atlassian.net/wiki/spaces/RC/pages/1838907393/Recovering+files+from+HOME)
+
+
+7. ## Jupiter environment setup(for Python)
 https://asurc.atlassian.net/wiki/spaces/RC/pages/1695285256/Jupyter+kernels+on+Sol
