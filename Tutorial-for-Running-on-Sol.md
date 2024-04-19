@@ -75,21 +75,7 @@ SSH is the most versatile method, we can directly connect to Sol supercomputers 
 
 [Prompt Sol Connection](https://asurc.atlassian.net/wiki/spaces/RC/pages/1643905025/Connecting+to+the+Supercomputer+with+SSH)
 
-4. ## Environment setup (For Python)
-
-While we normally use conda to set up the environment with a YAML file, here we need to use mamba as the environment manager to set up. 
-
-Here is the detailed link for support:
-
-[Environment Setup Guide](https://asurc.atlassian.net/wiki/spaces/RC/pages/1663827969/Python+on+Sol+-+Using+Environments)
-
-However, if you are using a YAML file to set up your environment, I strongly recommend you not to follow the instructions from the link but directly use the command line:
-`conda env create -n <envname> -f <filename>`
-
-While setting up your environment, you can use `-h` frequently to see the guides to remove, update, create, list packages, and etc.
-After setup, you can use `resource activate <envname>` and `resource deactivate` to manage the environment you want to use. 
-
-5. ## Running code
+4. ## Running code
 
 **NEVER EVER RUN YOUR COMMAND ON LOGIN SESSION!!!!!!**
 
@@ -152,7 +138,7 @@ If you want to kill a job process, you can use `scancel <jobid>` to do it
 
 **Time tip: you can type `time` before your desired command to check the process time for completing the command seeing the performance of the code.**
 
-6. ## Recover files
+5. ## Recover files
 To track the old version of your workspace, you could use `.snapshot` command. 
 After logging in your account, you could type `cd .snapshot`, and the directory will be led to the history files containing old versions of your workspace with different date. 
 
@@ -182,6 +168,6 @@ ScheduleName_duration_2023-06-29_12:00/  ScheduleName_duration_2023-07-13_12:00/
 ```
 [More information about files recovery](https://asurc.atlassian.net/wiki/spaces/RC/pages/1838907393/Recovering+files+from+HOME)
 
-
-7. ## Jupiter environment setup(for Python)
-https://asurc.atlassian.net/wiki/spaces/RC/pages/1695285256/Jupyter+kernels+on+Sol
+6. ## [Python Environment Setup Related Tutorials](https://github.com/pyjiang/pyjiang.github.io/wiki/Extended-Sol-Tutorial-for-Python)
+* [Environment setup (For Python)](https://github.com/pyjiang/pyjiang.github.io/wiki/Extended-Sol-Tutorial-for-Python#environment-setup-for-python)
+* [Jupiter environment setup (for Python)](https://github.com/pyjiang/pyjiang.github.io/wiki/Extended-Sol-Tutorial-for-Python#jupiter-environment-setupfor-python)
