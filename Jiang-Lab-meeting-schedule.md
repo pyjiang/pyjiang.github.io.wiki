@@ -18,7 +18,7 @@ Welcome to the Jiang Lab wiki!
 | 07/22/2024  | Round Table   ||
 | 07/29/2024  | Arin   ||
 | 08/05/2024  | CRISPR group   ||
-| 08/12/2024  | Tianyu   ||
+| 08/12/2024  | Tianyu   |Research updates|
 
 
 2024 Spring Lab meeting schedule:
