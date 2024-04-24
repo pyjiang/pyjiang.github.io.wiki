@@ -37,7 +37,7 @@ Students and student resources such as the Library can continue to use the curre
 
 **The third box is used to enter a second authentication factor.**
 
-* Type **push**into the box to receive a Duo push notification from the Duo app on your smartphone, then click "OK". After you confirm the Duo push notification on your smartphone, you will be logged into the ASU 2FA VPN.
+* Type **push** into the box to receive a Duo push notification from the Duo app on your smartphone, then click "OK". After you confirm the Duo push notification on your smartphone, you will be logged into the ASU 2FA VPN.
 
 * Type **phone** into the box to receive a Duo phone call notification, then click “OK”. When you receive the phone call, just follow the automated instructions and you will be logged into the ASU 2FA VPN.
 
