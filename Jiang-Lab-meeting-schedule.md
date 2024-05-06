@@ -4,7 +4,7 @@ Welcome to the Jiang Lab wiki!
 
 | Date     | Presenter | Type | 
 | ----------- | ----------- | ----------- |
-| 05/06/2024  | Chetan & Pratham     | [Journal Club](https://www.nature.com/articles/s41467-023-44112-2) |
+| 05/17/2024  | Chetan & Pratham     | [Journal Club](https://www.nature.com/articles/s41467-023-44112-2) |
 | 05/17/2024  | Raida     | [Journal Club](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9878224/) |
 | 05/20/2024  | Tianyu & Brenda    | [Journal Club](https://www.nature.com/articles/s41467-023-38099-z/) |
 | 05/27/2024  | Holiday   | No meeting|
