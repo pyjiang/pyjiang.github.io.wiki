@@ -68,12 +68,12 @@ Right click the icon, and choose either VPN Disconnect or Quit.
 
 Web Portal is friendly for new user to virtually see the job processing, file storage and etc.: 
 
-[Web Portal Sol Connection](https://asurc.atlassian.net/wiki/spaces/RC/pages/677478401/Connecting+to+the+Supercomputer+with+the+Web+Portal)
+[Web Portal Sol Connection](https://ood05.sol.rc.asu.edu/pun/sys/dashboard)
 
 SSH is the most versatile method, we can directly connect to Sol supercomputers by running the command on prompt: 
 `ssh ASURITE@login.sol.rc.asu.edu`, where ASURITE means your ASU ID.
 
-[Prompt Sol Connection](https://asurc.atlassian.net/wiki/spaces/RC/pages/1643905025/Connecting+to+the+Supercomputer+with+SSH)
+[Prompt Sol Connection](https://asurc.atlassian.net/wiki/spaces/RC/pages/1905131521/Connecting+to+the+Supercomputers+with+SSH)
 
 4. ## Running code
 
