@@ -7,5 +7,5 @@
       - ### [Running code](https://github.com/pyjiang/pyjiang.github.io/wiki/Tutorial-for-Running-on-Sol#running-code)
       - ### [Recover files](https://github.com/pyjiang/pyjiang.github.io/wiki/Tutorial-for-Running-on-Sol#recover-files)
    - ### [Extended Sol Tutorial for Python](https://github.com/pyjiang/pyjiang.github.io/wiki/Extended-Sol-Tutorial-for-Python)
-      - ### [Environment setup](https://github.com/pyjiang/pyjiang.github.io/wiki/Tutorial-for-Running-on-Sol#environment-setup-for-python)
-      - ### [Jupiter environment setup](https://github.com/pyjiang/pyjiang.github.io/wiki/Tutorial-for-Running-on-Sol#jupiter-environment-setupfor-python)
+      - ### [Environment setup](https://github.com/pyjiang/pyjiang.github.io/wiki/Extended-Sol-Tutorial-for-Python#environment-setup-for-python)
+      - ### [Jupiter environment setup](https://github.com/pyjiang/pyjiang.github.io/wiki/Extended-Sol-Tutorial-for-Python#jupiter-environment-setupfor-python)
