@@ -87,9 +87,9 @@ There are two ways to run your code:
 
   You can request an interactive session with different standards you want including memory space, time, cpu, gpu, node, and etc.
 
-  [Interactive Session](https://asurc.atlassian.net/wiki/spaces/RC/pages/45776897/Starting+Interactive+Sessions)
+  [Interactive Session](https://asurc.atlassian.net/wiki/spaces/RC/pages/1905066208/Initiating+an+Interactive+Session)
 
-  [Requesting Resources](https://asurc.atlassian.net/wiki/spaces/RC/pages/1642102826/Requesting+Resources+on+Sol)
+  [Requesting Resources](https://asurc.atlassian.net/wiki/spaces/RC/pages/1908998178/Sol+Hardware+-+How+to+Request)
  
   After entering your interactive session, you may need to re-activate the environment. And then, feel free to execute your command!
 
@@ -99,7 +99,7 @@ There are two ways to run your code:
 
   Another way is submitting a job to Sol by a shell script containing the standards and commands you want to run. It might take a longer waiting time as you require more resources for your job. 
 
-  [Job Script Guide](https://asurc.atlassian.net/wiki/spaces/RC/pages/45678605/Creating+SBATCH+scripts)
+  [Job Script Guide](https://asurc.atlassian.net/wiki/spaces/RC/pages/1905131604/Slurm+-+SBATCH+Job+Scripts)
 
   I recommend you to modify the error and output file location to a separate directory for collecting and tracking.
   
@@ -166,7 +166,7 @@ ScheduleName_duration_2023-06-29_12:00/  ScheduleName_duration_2023-07-13_12:00/
 [wdizon@login01:~/.snapshot/ScheduleName_duration_2023-07-07_12:00]$ cp -v usage_compare ~/usage_compare.recovered
 'usage_compare' -> '/home/wdizon/usage_compare.recovered'
 ```
-[More information about files recovery](https://asurc.atlassian.net/wiki/spaces/RC/pages/1838907393/Recovering+files+from+HOME)
+[More information about files recovery](https://asurc.atlassian.net/wiki/spaces/RC/pages/2054718027/Recovering+files+from+HOME)
 
 6. ## [Python Environment Setup Related Tutorials](https://github.com/pyjiang/pyjiang.github.io/wiki/Extended-Sol-Tutorial-for-Python)
 * [Environment setup (For Python)](https://github.com/pyjiang/pyjiang.github.io/wiki/Extended-Sol-Tutorial-for-Python#environment-setup-for-python)
