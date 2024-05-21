@@ -1,9 +1,9 @@
 1. ## Get an Account on the ASU Supercomputers
-[How to request an account for using Sol Supercomputer](https://cores.research.asu.edu/research-computing/get-started/create-an-account?check_logged_in=1)
+[How to request an account for using Sol Supercomputer](https://asurc.atlassian.net/wiki/spaces/RC/pages/1905066080/Getting+Access+to+the+ASU+Supercomputers)
 
 Once the form is submitted, your request will be reviewed and your account will be created within two business days. An email with onboarding instructions will be sent to you once your account is ready. 
 
-[More Account request and setup related information](https://asurc.atlassian.net/wiki/spaces/RC/pages/45121555/Getting+an+Account+on+the+ASU+Supercomputers)
+[More Account request and setup related information](https://asurc.atlassian.net/wiki/spaces/RC/pages/1852637216/Supercomputers)
 
 2. ## Preparation before login
 
