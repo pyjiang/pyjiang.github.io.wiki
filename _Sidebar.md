@@ -1,6 +1,6 @@
 - ### [Jiang Lab Home](https://github.com/pyjiang/pyjiang.github.io/wiki)
    - ### [Lab meeting schedule](https://github.com/pyjiang/pyjiang.github.io/wiki/Jiang-Lab-meeting-schedule)
-   - ### [Tutorial for Running on Sol](https://github.com/pyjiang/pyjiang.github.io/wiki/Sol-Tutorial-Overview)   
+   - ### [Sol Tutorial Overview](https://github.com/pyjiang/pyjiang.github.io/wiki/Sol-Tutorial-Overview)   
       - ### [Preparation For Using Sol](https://github.com/pyjiang/pyjiang.github.io/wiki/Preparation-For-Using-Sol)
       - ### [Computation Instructions and Tips](https://github.com/pyjiang/pyjiang.github.io/wiki/Computation-Instructions-and-Tips)
       - ### [Python User Guide](https://github.com/pyjiang/pyjiang.github.io/wiki/Extended-Sol-Tutorial-for-Python)
