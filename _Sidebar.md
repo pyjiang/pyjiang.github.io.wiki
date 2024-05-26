@@ -3,4 +3,4 @@
    - ### [Sol Tutorial Overview](https://github.com/pyjiang/pyjiang.github.io/wiki/Sol-Tutorial-Overview)   
       - ### [Preparation For Using Sol](https://github.com/pyjiang/pyjiang.github.io/wiki/Preparation-For-Using-Sol)
       - ### [Computation Instructions and Tips](https://github.com/pyjiang/pyjiang.github.io/wiki/Computation-Instructions-and-Tips)
-      - ### [Python User Guide](https://github.com/pyjiang/pyjiang.github.io/wiki/Extended-Sol-Tutorial-for-Python)
+      - ### [Python User Guide](https://github.com/pyjiang/pyjiang.github.io/wiki/Python-User-Guide)
