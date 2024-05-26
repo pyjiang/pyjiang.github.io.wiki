@@ -5,6 +5,6 @@
 ## [Computation Instructions and Tips](https://github.com/pyjiang/pyjiang.github.io/wiki/Computation-Instructions-and-Tips)
 * Running code
 * Recover files
-## [Python User Guide](https://github.com/pyjiang/pyjiang.github.io/wiki/Extended-Sol-Tutorial-for-Python)
+## [Python User Guide](https://github.com/pyjiang/pyjiang.github.io/wiki/Python-User-Guide)
 * Environment setup (For Python)
 * Jupiter environment setup (for Python)
