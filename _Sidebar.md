@@ -1,11 +1,5 @@
 - ### [Jiang Lab Home](https://github.com/pyjiang/pyjiang.github.io/wiki)
    - ### [Lab meeting schedule](https://github.com/pyjiang/pyjiang.github.io/wiki/Jiang-Lab-meeting-schedule)
    - ### [Tutorial for Running on Sol](https://github.com/pyjiang/pyjiang.github.io/wiki/Tutorial-for-Running-on-Sol)
-      - ### [Get an Account on the ASU Supercomputers](https://github.com/pyjiang/pyjiang.github.io/wiki/Tutorial-for-Running-on-Sol#get-an-account-on-the-asu-supercomputers)
-      - ### [Preparation before login](https://github.com/pyjiang/pyjiang.github.io/wiki/Tutorial-for-Running-on-Sol#preparation-before-login)
-      - ### [Login to Sol server with the Web Portal or SSH](https://github.com/pyjiang/pyjiang.github.io/wiki/Tutorial-for-Running-on-Sol#login-to-sol-server-with-the-web-portal-or-ssh)
-      - ### [Running code](https://github.com/pyjiang/pyjiang.github.io/wiki/Tutorial-for-Running-on-Sol#running-code)
-      - ### [Recover files](https://github.com/pyjiang/pyjiang.github.io/wiki/Tutorial-for-Running-on-Sol#recover-files)
+     
    - ### [Extended Sol Tutorial for Python](https://github.com/pyjiang/pyjiang.github.io/wiki/Extended-Sol-Tutorial-for-Python)
-      - ### [Environment setup](https://github.com/pyjiang/pyjiang.github.io/wiki/Extended-Sol-Tutorial-for-Python#environment-setup-for-python)
-      - ### [Jupiter environment setup](https://github.com/pyjiang/pyjiang.github.io/wiki/Extended-Sol-Tutorial-for-Python#jupiter-environment-setupfor-python)
