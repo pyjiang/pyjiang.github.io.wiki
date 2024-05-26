@@ -1,11 +1,11 @@
-1. ## Get an Account on the ASU Supercomputers
+## Get an Account on the ASU Supercomputers
 [How to request an account for using Sol Supercomputer](https://asurc.atlassian.net/wiki/spaces/RC/pages/1905066080/Getting+Access+to+the+ASU+Supercomputers)
 
 Once the form is submitted, your request will be reviewed and your account will be created within two business days. An email with onboarding instructions will be sent to you once your account is ready. 
 
 [More Account request and setup related information](https://asurc.atlassian.net/wiki/spaces/RC/pages/1852637216/Supercomputers)
 
-2. ## Preparation before login
+## Preparation before login
 
 Before you connect to login to Sol server, make sure you have already connected to the ASU vpn with Cisco Secure Client. Following the instructions from the link to setup Cisco Secure Client.
 
@@ -64,7 +64,7 @@ Right click the icon, and choose either VPN Disconnect or Quit.
 
 ![image](https://github.com/pyjiang/pyjiang.github.io/assets/70619095/ba6670f8-b289-470e-ad76-fe811b34fb7a)
 
-3. ## Login to Sol server with the Web Portal or SSH
+## Login to Sol server with the Web Portal or SSH
 
 Web Portal is friendly for new user to virtually see the job processing, file storage and etc.: 
 
