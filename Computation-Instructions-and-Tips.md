@@ -1,4 +1,4 @@
-1. ## Running code
+## Running code
 
 **NEVER EVER RUN YOUR COMMAND ON LOGIN SESSION!!!!!!**
 
@@ -61,7 +61,7 @@ If you want to kill a job process, you can use `scancel <jobid>` to do it
 
 **Time tip: you can type `time` before your desired command to check the process time for completing the command seeing the performance of the code.**
 
-2. ## Recover files
+## Recover files
 To track the old version of your workspace, you could use `.snapshot` command. 
 After logging in your account, you could type `cd .snapshot`, and the directory will be led to the history files containing old versions of your workspace with different date. 
 
