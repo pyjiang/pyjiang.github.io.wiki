@@ -12,8 +12,43 @@ There are two ways to run your code:
 
   [Interactive Session](https://asurc.atlassian.net/wiki/spaces/RC/pages/1905066208/Initiating+an+Interactive+Session)
 
-  [Requesting Resources](https://asurc.atlassian.net/wiki/spaces/RC/pages/1908998178/Sol+Hardware+-+How+to+Request)
- 
+  Code Example:
+
+  ```
+  interactive -N 2-4 -n 10 -c 5      # this interactive session is requesting 2-4(MIN & MAX) nodes to allow tasks to spread across, with 10 TASKS and 5 CPUs per TASK
+  ```
+  [Requesting Resources Guide](https://asurc.atlassian.net/wiki/spaces/RC/pages/1908998178/Sol+Hardware+-+How+to+Request)
+  
+  Requesting Memory:
+  ```
+  #SBATCH -c 1
+  #SBATCH -N 1
+  #SBATCH --mem=120G
+  or
+  interactive -N 1 -c 1 --mem=120G
+  ```
+  If you do not specify --mem, you will be allocated 2GiB per CPU core OR 24GiB per GPU
+
+  To request more than 512GiB of memory, you will need to use the [highmem partition](https://asurc.atlassian.net/wiki/spaces/RC/pages/1908867081)
+  ```
+  #SBATCH -p highmem
+  #SBATCH --mem=1400G
+  ```
+  Requesting GPUs:
+
+  To request a GPU, you can specify the -G option within your job request where n stands as the number of GPUs you want to request:
+  ```
+  #SBATCH -G n
+  or 
+  interactive -G n
+  ```
+  To request a specific type of GPU (a100 for example):
+  ```
+  #SBATCH-G a100:1
+  or
+  interactive -G a100:1
+  ```
+
   After entering your interactive session, you may need to re-activate the environment. And then, feel free to execute your command!
 
   `CTL+D` to exit the interactive session.
@@ -44,22 +79,22 @@ There are two ways to run your code:
   <code you want to run>
   ```
 
-Be careful, you can create the job script by creating a notepad file and rename it to sh file format by adding .sh but it might show the error:
+  Be careful, you can create the job script by creating a notepad file and rename it to sh file format by adding .sh but it might show the error:
 
-```
-sbatch: error: Batch script contains DOS line breaks
-sbatch: error: instead of expected UNIX line breaks 
-```
+  ```
+  sbatch: error: Batch script contains DOS line breaks
+  sbatch: error: instead of expected UNIX line breaks 
+  ```
 
-If so, you can use this command to convert the file to proper format:
+  If so, you can use this command to convert the file to proper format:
 
-`dos2unix myscript.sh`
+  `dos2unix myscript.sh`
 
-After you submit your jobs, you can check the status of your jobs by the command: `squeue -u <username>`
+  After you submit your jobs, you can check the status of your jobs by the command: `squeue -u <username>`
 
-If you want to kill a job process, you can use `scancel <jobid>` to do it 
+  If you want to kill a job process, you can use `scancel <jobid>` to do it 
 
-**Time tip: you can type `time` before your desired command to check the process time for completing the command seeing the performance of the code.**
+  **Time tip: you can type `time` before your desired command to check the process time for completing the command seeing the performance of the code.**
 
 ## Recover files
 To track the old version of your workspace, you could use `.snapshot` command. 
