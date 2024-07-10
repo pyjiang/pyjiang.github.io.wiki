@@ -97,31 +97,32 @@ There are two ways to run your code:
   **Time tip: you can type `time` before your desired command to check the process time for completing the command seeing the performance of the code.**
 
 ## Recover files
-To track the old version of your workspace, you could use `.snapshot` command. 
-After logging in your account, you could type `cd .snapshot`, and the directory will be led to the history files containing old versions of your workspace with different date. 
+  To track the old version of your workspace, you could use `.snapshot` command. 
+  After logging in your account, you could type `cd .snapshot`, and the directory will be led to the history files containing old versions of your 
+workspace with different date. 
 
-```
-[wdizon@login01:~]$ cd ~/.snapshot
-[wdizon@login01:~/.snapshot]$ ls
-ScheduleName_duration_2023-06-16_12:00/  ScheduleName_duration_2023-06-30_12:00/
-ScheduleName_duration_2023-06-17_12:00/  ScheduleName_duration_2023-07-01_12:00/
-ScheduleName_duration_2023-06-18_12:00/  ScheduleName_duration_2023-07-02_12:00/
-ScheduleName_duration_2023-06-19_12:00/  ScheduleName_duration_2023-07-03_12:00/
-ScheduleName_duration_2023-06-20_12:00/  ScheduleName_duration_2023-07-04_12:00/
-ScheduleName_duration_2023-06-21_12:00/  ScheduleName_duration_2023-07-05_12:00/
-ScheduleName_duration_2023-06-22_12:00/  ScheduleName_duration_2023-07-06_12:00/
-ScheduleName_duration_2023-06-23_12:00/  ScheduleName_duration_2023-07-07_12:00/
-ScheduleName_duration_2023-06-24_12:00/  ScheduleName_duration_2023-07-08_12:00/
-ScheduleName_duration_2023-06-25_12:00/  ScheduleName_duration_2023-07-09_12:00/
-ScheduleName_duration_2023-06-26_12:00/  ScheduleName_duration_2023-07-10_12:00/
-ScheduleName_duration_2023-06-27_12:00/  ScheduleName_duration_2023-07-11_12:00/
-ScheduleName_duration_2023-06-28_12:00/  ScheduleName_duration_2023-07-12_12:00/
-ScheduleName_duration_2023-06-29_12:00/  ScheduleName_duration_2023-07-13_12:00/
-```
-**However**, while it is possible to interact with these files in their current location under .snapshot, it is not recommended to do so. Instead, identify the files you wish to recover (using either command line tools like above, or SFTP/SCP tools like Filezilla or Cyberduck), to copy these files back to your $HOME in a new location.
+  ```
+  [wdizon@login01:~]$ cd ~/.snapshot
+  [wdizon@login01:~/.snapshot]$ ls
+  ScheduleName_duration_2023-06-16_12:00/  ScheduleName_duration_2023-06-30_12:00/
+  ScheduleName_duration_2023-06-17_12:00/  ScheduleName_duration_2023-07-01_12:00/
+  ScheduleName_duration_2023-06-18_12:00/  ScheduleName_duration_2023-07-02_12:00/
+  ScheduleName_duration_2023-06-19_12:00/  ScheduleName_duration_2023-07-03_12:00/
+  ScheduleName_duration_2023-06-20_12:00/  ScheduleName_duration_2023-07-04_12:00/
+  ScheduleName_duration_2023-06-21_12:00/  ScheduleName_duration_2023-07-05_12:00/
+  ScheduleName_duration_2023-06-22_12:00/  ScheduleName_duration_2023-07-06_12:00/
+  ScheduleName_duration_2023-06-23_12:00/  ScheduleName_duration_2023-07-07_12:00/
+  ScheduleName_duration_2023-06-24_12:00/  ScheduleName_duration_2023-07-08_12:00/
+  ScheduleName_duration_2023-06-25_12:00/  ScheduleName_duration_2023-07-09_12:00/
+  ScheduleName_duration_2023-06-26_12:00/  ScheduleName_duration_2023-07-10_12:00/
+  ScheduleName_duration_2023-06-27_12:00/  ScheduleName_duration_2023-07-11_12:00/
+  ScheduleName_duration_2023-06-28_12:00/  ScheduleName_duration_2023-07-12_12:00/
+  ScheduleName_duration_2023-06-29_12:00/  ScheduleName_duration_2023-07-13_12:00/
+  ```
+  **However**, while it is possible to interact with these files in their current location under .snapshot, it is not recommended to do so. Instead, identify the files you wish to recover (using either command line tools like above, or SFTP/SCP tools like Filezilla or Cyberduck), to copy these files back to your $HOME in a new location.
 
-```
-[wdizon@login01:~/.snapshot/ScheduleName_duration_2023-07-07_12:00]$ cp -v usage_compare ~/usage_compare.recovered
-'usage_compare' -> '/home/wdizon/usage_compare.recovered'
-```
-[More information about files recovery](https://asurc.atlassian.net/wiki/spaces/RC/pages/2054718027/Recovering+files+from+HOME)
+  ```
+  [wdizon@login01:~/.snapshot/ScheduleName_duration_2023-07-07_12:00]$ cp -v usage_compare ~/usage_compare.recovered
+  'usage_compare' -> '/home/wdizon/usage_compare.recovered'
+  ```
+  [More information about files recovery](https://asurc.atlassian.net/wiki/spaces/RC/pages/2054718027/Recovering+files+from+HOME)
