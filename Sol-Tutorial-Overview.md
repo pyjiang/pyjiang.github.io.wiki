@@ -9,6 +9,4 @@
 ## [Python User Guide](https://github.com/pyjiang/pyjiang.github.io/wiki/Python-User-Guide)
 * Environment setup (For Python)
 * Jupiter environment setup (for Python)
-## [Python User Guide](https://github.com/pyjiang/pyjiang.github.io/wiki/Python-User-Guide)
-* Environment setup (For Python)
-* Jupiter environment setup (for Python)
+## [Potential Issue Caused by the SOL]()
