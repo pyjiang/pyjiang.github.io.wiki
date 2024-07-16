@@ -10,7 +10,7 @@ However, if you are using a YAML file to set up your environment, I strongly rec
 `conda env create -n <envname> -f <filename>`
 
 While setting up your environment, you can use `-h` frequently to see the guides to remove, update, create, list packages, and etc.
-After setup, you can use `resource activate <envname>` and `resource deactivate` to manage the environment you want to use. 
+After setup, you can use `source activate <envname>` and `source deactivate` to manage the environment you want to use. 
 
 ## Jupiter environment setup(for Python)
 https://asurc.atlassian.net/wiki/spaces/KESC/pages/1915224178/Preparing+Python+Environments+for+Jupyter
