@@ -1,5 +1,27 @@
 Welcome to the Jiang Lab wiki!
 
+2024 Fall Lab meeting schedule
+| Date     | Presenter | Type | 
+| ----------- | ----------- | ----------- |
+| 08/27/2024  | Amanda & Shreya     | Journal Club|
+| 09/03/2024  | Raida     | [Journal Club](https://www.biorxiv.org/content/10.1101/2024.07.05.602252v1.abstract?%3Fcollection=) |
+| 09/10/2024  | Arin    | Journal Club|
+| 09/17/2024  | Valeria & Corrine   | [Journal Club](https://royalsocietypublishing.org/doi/10.1098/rspb.2024.0064)|
+| 09/24/2024  | Tianyu & Brenda   | Research Updates|
+| 10/01/2024  | Round Table   | |
+| 10/08/2024  | Valeria   | Research Updates |
+| 10/15/2024  | Fall Break   | No meeting |
+| 10/22/2024  | Shreya  | Research Updates |
+| 10/29/2024  | Raida  | Research Updates |
+| 10/29/2024  | Arin  | CME Seminar Practice |
+| 11/12/2024  | Chetan & Pratham  | Research Updates |
+| 11/19/2024  | Brenda  | Journal Club |
+| 11/26/2024  | Thanksgiving break | No meeting |
+| 12/03/2024  | CRISPR group |  Research Updates|
+| 12/10/2024  | Round Table| |
+
+
+
 2024 Summer Lab meeting schedule
 
 | Date     | Presenter | Type | 
