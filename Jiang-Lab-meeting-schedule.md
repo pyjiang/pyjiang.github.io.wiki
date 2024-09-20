@@ -7,7 +7,7 @@ Welcome to the Jiang Lab wiki!
 | 09/03/2024  | Raida     | [Journal Club](https://www.biorxiv.org/content/10.1101/2024.07.05.602252v1.abstract?%3Fcollection=) |
 | 09/10/2024  | Arin    | [Journal Club](https://www.nature.com/articles/s41467-024-49992-6)|
 | 09/17/2024  | Valeria & Corrine   | [Journal Club](https://royalsocietypublishing.org/doi/10.1098/rspb.2024.0064)|
-| 09/24/2024  | Tianyu & Brenda   | Research Updates|
+| 09/24/2024  | Tianyu & Brenda & Sri   | Research Updates|
 | 10/01/2024  | Round Table   | |
 | 10/08/2024  | Valeria   | Research Updates |
 | 10/15/2024  | Fall Break   | No meeting |
