@@ -16,5 +16,5 @@ Welcome to Jiang Lab wiki!
 
 ## General guidelines to request the letter of recommendation:
 - Dr. Jiang generally provides a letter of recommendation when the student has worked in the lab for at least 6 months. The student needs to discuss with Dr. Jiang to find out the possibility. 
-- If you need a brand new letter of recommendation, please contact Dr. Jiang 3 weeks ahead of time.
-- If you need an updated letter, please contact Dr. Jiang 2 weeks ahead of time.
+- If you need a brand new letter of recommendation, please contact Dr. Jiang at least 3 weeks ahead of time.
+- If you need an updated letter, please contact Dr. Jiang at least 2 weeks ahead of time.
