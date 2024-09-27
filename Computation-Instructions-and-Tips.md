@@ -90,11 +90,96 @@ There are two ways to run your code:
 
   `dos2unix myscript.sh`
 
-  After you submit your jobs, you can check the status of your jobs by the command: `squeue -u <username>`
+  After you submit your jobs, you can check the status of your jobs by the command: `squeue -u <username>`.
 
-  If you want to kill a job process, you can use `scancel <jobid>` to do it 
+  If you want to kill a job process, you can use `scancel <jobid>` to kill a specific job or `scancel <username>` to cancel all jobs under your account. 
+  
+  If you want to check the sbatch file for submitted job:
+  * For running job you can use `scontrol write batch_script <jobID> `
+  * For finished job, use `showjob <jobID>`
+  
 
   **Time tip: you can type `time` before your desired command to check the process time for completing the command seeing the performance of the code.**
+
+## Multiple Job iteratively submissions
+  In further research, most of time we will prefer to submit jobs to better track back the output and error messages, and we need to submit multiple jobs at the same time. Here are some ways listed by Research Computing Team to submit multiple similar jobs simultaneously.
+  [More information about job array](https://asurc.atlassian.net/wiki/spaces/RC/pages/1974927641/Job+Array+Examples)
+  However, We found that even the methods listed above could be helpful in some cases, but actually the multiple-job submission can be done within a simple sbatch file.
+  The following lab-generated code is based on this logic: 
+  * Access the directory containing the inputs and store their path.
+  * Use for loop to walk through all inputs separately.
+  * For each input file, we write a corresponding sbatch file and save it to a directory.
+  * After saving the single sbatch file, this code will immediately sbatch it to submit this job.
+  * Iteratively do the same thing over every input under the input directory. 
+```
+#!/bin/bash
+
+[ -e <the path containing all inputs>] | exit 0
+
+prefix=$(pwd)   # store the home path as prefix
+echo $prefix    
+for f in regression_args/avgfp/fcn/*; do  # go through all input files
+echo "#!/bin/bash                         # start writing the separate sbatch file for each input
+#SBATCH -N 1 --mem=16G # number of nodes
+#SBATCH -c 1           # Request one CPU
+#SBATCH -G 2           # Request two GPUs
+#SBATCH -t 0-18:00:00  # time in d-hh:mm:ss
+#SBATCH -p general     # partition 
+#SBATCH -q public
+#SBATCH -o <filename to save output>     # file to save job's STDOUT (%j = JobId)
+#SBATCH -e <filename to save error>      # file to save job's STDERR (%j = JobId)
+
+module load mamba/latest
+source activate <desired environmet>
+
+<desired command> @$prefix/$f            # the input format will be <path name>/<input file name> 
+
+" > ./<directory name for saving sbatch files>/<sbatch file name>.sh  # save the file to desired directory with the name you generated
+sbatch ./<directory name for saving sbatch files>/<sbatch file name>.sh # run it
+sleep 0.05      # avoid crowdedness caused by massive job submission at the same time 
+done
+```
+
+To help you better understand this sbatch file, here is the code sample.
+
+```
+#!/bin/bash
+
+[ -e regression_args/avgfp/fcn] | exit 0
+
+prefix=$(pwd)
+echo $prefix
+for f in regression_args/avgfp/fcn/*; do            # the input files here are some txt files with name as integer, like 0.txt
+part=$(basename "$f")                               
+name=$(echo $part | cut -d '.' -f 1)                # save the integer part in file name as name
+echo "#!/bin/bash
+#SBATCH -N 1 --mem=16G # number of nodes
+#SBATCH -c 1           # Request one CPU
+#SBATCH -G 2           # Request two GPUs
+#SBATCH -t 0-18:00:00  # time in d-hh:mm:ss
+#SBATCH -p general     # partition 
+#SBATCH -q public
+#SBATCH -o results/avgfp/cnn/avgfp_cnn_0.%j.out # file to save job's STDOUT (%j = JobId)
+#SBATCH -e results/avgfp/cnn/avgfp_cnn_0.%j.err # file to save job's STDERR (%j = JobId)
+#SBATCH --export=NONE
+
+module load mamba/latest
+source activate nn4dms_gpu
+
+python code/regression.py @$prefix/$f
+" > ./intermediate/avgfp/fcn/gpu/avgfp_fcn_$name.sh         # use saved name as id to name its corresponding sbatch file. Input as 0.txt -> 0.sh
+sbatch ./intermediate/avgfp/fcn/gpu/avgfp_fcn_$name.sh
+sleep 0.05
+done
+```
+
+From this sample we can see there are some modification based on the previous version. In this sample, the author access all inputs in `regression_args/avgfp/fcn`, and separately save the name part of input file and use it to name the corresponding sbatch file, which could be helpful to track back them. Basically, you can do any modifications on this code like this to help you improve efficiency and clarity. Also, because this file is also saving the generated sbatch files, if you are going to resubmit the same things, you can easily do command `FOR %i IN <directory saving generated files> DO sbatch %i`
+
+**When we save the sbatch files, we are not creating a new directory, so MAKE SURE you have created the directory under the path you want it to be in before you run this sbatch file.**
+
+**Unlike the regular sbatch file, to run this file for multiple-job submission, you need to do `./*.sh` or `bash *.sh`, where `*.sh` means the multiple-job submission sbatch file you create.**
+
+
 
 ## Recover files
   To track the old version of your workspace, you could use `.snapshot` command. 
