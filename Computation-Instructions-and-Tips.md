@@ -103,8 +103,11 @@ There are two ways to run your code:
 
 ## Multiple Job iteratively submissions
   In further research, most of time we will prefer to submit jobs to better track back the output and error messages, and we need to submit multiple jobs at the same time. Here are some ways listed by Research Computing Team to submit multiple similar jobs simultaneously.
+
   [More information about job array](https://asurc.atlassian.net/wiki/spaces/RC/pages/1974927641/Job+Array+Examples)
+
   However, We found that even the methods listed above could be helpful in some cases, but actually the multiple-job submission can be done within a simple sbatch file.
+
   The following lab-generated code is based on this logic: 
   * Access the directory containing the inputs and store their path.
   * Use for loop to walk through all inputs separately.
