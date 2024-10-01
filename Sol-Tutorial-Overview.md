@@ -10,3 +10,4 @@
 * Environment setup (For Python)
 * Jupiter environment setup (for Python)
 ## [Potential Issues Caused by the SOL]()
+* [Slides updating with new issue on SOL or PHX](https://docs.google.com/presentation/d/1ASsuySLJniwQYgCjr7cBTmi_3Aik5h0p5Ha7zhDD6xw/edit?usp=sharing)
