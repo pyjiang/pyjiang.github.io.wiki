@@ -10,4 +10,3 @@
 * Environment setup (For Python)
 * Jupiter environment setup (for Python)
 ## [Potential Issues Caused by the SOL]()
-Coming soon
