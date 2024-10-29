@@ -1,4 +1,4 @@
-[new user guide for from ASU Research Computing](https://asurc.atlassian.net/wiki/spaces/RC/pages/1905721457/New+User+Guide)
+[new user guide from ASU Research Computing](https://asurc.atlassian.net/wiki/spaces/RC/pages/1905721457/New+User+Guide)
 
 ## [Preparation For Using Sol](https://github.com/pyjiang/pyjiang.github.io/wiki/Preparation-For-Using-Sol)
 * Get an Account on the ASU Supercomputers
