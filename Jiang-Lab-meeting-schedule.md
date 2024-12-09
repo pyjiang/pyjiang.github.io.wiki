@@ -15,10 +15,10 @@ Welcome to the Jiang Lab wiki!
 | 10/29/2024  | Shreya & Raida  | Research Updates |
 | 11/05/2024  | Arin  | CME Seminar Practice |
 | 11/12/2024  | Chetan & Pratham  | [Journal Club](https://www.biorxiv.org/content/10.1101/2024.05.17.594464v1) |
-| 11/19/2024  | Brenda  | [Journal Club](https://www.embopress.org/doi/full/10.1038/s44318-024-00109-1) |
+| 11/19/2024  | No meeting  |  |
 | 11/26/2024  | Thanksgiving break | No meeting |
 | 12/03/2024  | CRISPR group |  Research Updates|
-| 12/10/2024  | Round Table| |
+| 12/10/2024  | Brenda| [Journal Club](https://www.embopress.org/doi/full/10.1038/s44318-024-00109-1) |
 
 
 
