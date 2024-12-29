@@ -13,6 +13,6 @@ Welcome to Jiang Lab wiki!
 
 - You can find the current lab meeting schedule [here](https://github.com/pyjiang/pyjiang.github.io/wiki/Jiang-Lab-meeting-schedule).
 - For research computing using SOL or Phoenix cluster, please read this [tutorial](https://github.com/pyjiang/pyjiang.github.io/wiki/Sol-Tutorial-Overview) before you start. 
-- For all lab members, please review the (lab manual)[https://docs.google.com/document/d/1xoPNzR3g1ZTGdmu7J4EexM684zd94iLph0U5wbIlmCM/edit?usp=sharing]. 
+- For all lab members, please review the [lab manual](https://docs.google.com/document/d/1xoPNzR3g1ZTGdmu7J4EexM684zd94iLph0U5wbIlmCM/edit?usp=sharing). 
 
 
