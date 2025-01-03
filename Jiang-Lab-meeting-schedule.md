@@ -1,5 +1,34 @@
 Welcome to the Jiang Lab wiki!
 
+2025 Spring Lab meeting schedule
+| Date     | Presenter | Type | 
+| ----------- | ----------- | ----------- |
+| 01/17/2025  | Stephen Baehr   | Invited speaker |
+| 01/24/2025  | Valeria  | CME Seminar Practice |
+| 01/31/2025  | Jacob & Cian  | Research Updates |
+| 02/07/2025  | Joey Fedrow  | Invited speaker |
+| 02/14/2025  | Amanda & Shreya   | Journal Club|
+| 02/21/2025  | Sri & Fangwei   | Research Updates|
+| 02/28/2025  | Arin & Pratham   | Research Updates|
+| 03/07/2025  | Brenda & Cian   | [Journal Club](https://www.nature.com/articles/s41559-024-02352-5)|
+| 03/14/2025  | Amanda & Rosalie   | Research Updates|
+| 03/21/2025  | Pengyao   | Research Updates|
+| 03/28/2025  | Arin & Valeria   | Journal Club|
+| 04/04/2025  | Corrine | Journal Club|
+| 04/11/2025  | Brenda & Corrine | Research Updates|
+| 04/18/2025  | Pratham & Jacob | [Journal Club](https://www.nature.com/articles/s41586-022-04506-6)|
+| 04/25/2025  | Rosalie | [Journal Club](https://www.biorxiv.org/content/10.1101/2024.09.18.613708v1.full)|
+| 05/02/2025  | No meeting | |
+| 05/09/2025  | Shreya | Research Updates |
+| 05/16/2025  | Sri & Fangwei | Journal Club |
+| 05/23/2025  | Valeria | Research Updates |
+| 05/30/2025  | Arin | Research Updates |
+
+
+
+
+
+
 2024 Fall Lab meeting schedule
 | Date     | Presenter | Type | 
 | ----------- | ----------- | ----------- |
