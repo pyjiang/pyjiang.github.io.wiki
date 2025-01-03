@@ -4,6 +4,7 @@ Welcome to Jiang Lab wiki!
 - We have a lab-wide Dropbox folder to share important documentation (mostly wet lab). Please contact Corrine to get (read) access. We save presentation slides from each week there. 
 - We have a lab Google calendar and an email list. Please contact Valeria to get access.
 - We use Slack for most of our daily communication. Please contact Dr. Jiang to add to our Slack channel. 
+- Need to request door access from departmental admin through Dr. Jiang. 
 
 ## For wet-lab research:
 - Please receive proper training from Corrine or Valeria before starting. 
