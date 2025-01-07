@@ -7,7 +7,7 @@ Welcome to the Jiang Lab wiki!
 | 01/24/2025  | Valeria  | CME Seminar Practice |
 | 01/31/2025  | Jacob & Cian  | Research Updates |
 | 02/07/2025  | Joey Fedrow  | Invited speaker |
-| 02/14/2025  | Amanda & Shreya   | Journal Club|
+| 02/14/2025  | Amanda & Shreya   | [Journal Club](https://www.biorxiv.org/content/10.1101/2024.10.15.618488v2.full)|
 | 02/21/2025  | Sri & Fangwei   | Research Updates|
 | 02/28/2025  | Arin & Pratham   | Research Updates|
 | 03/07/2025  | Brenda & Cian   | [Journal Club](https://www.nature.com/articles/s41559-024-02352-5)|
