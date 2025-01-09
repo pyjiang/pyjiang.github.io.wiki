@@ -13,11 +13,11 @@ Welcome to the Jiang Lab wiki!
 | 03/07/2025  | Brenda & Cian   | [Journal Club](https://www.nature.com/articles/s41559-024-02352-5)|
 | 03/14/2025  | Amanda & Rosalie   | Research Updates|
 | 03/21/2025  | Pengyao   | Research Updates|
-| 03/28/2025  | Arin & Valeria   | Journal Club|
-| 04/04/2025  | Corrine | Journal Club|
+| 03/28/2025  | Arin & Valeria   | [Journal Club](https://www.science.org/doi/10.1126/science.adn0753)|
+| 04/04/2025  | Round table ||
 | 04/11/2025  | Brenda & Corrine | Research Updates|
 | 04/18/2025  | Pratham & Jacob | [Journal Club](https://www.nature.com/articles/s41586-022-04506-6)|
-| 04/25/2025  | Rosalie | [Journal Club](https://www.biorxiv.org/content/10.1101/2024.09.18.613708v1.full)|
+| 04/25/2025  | Rosalie & Corrine | [Journal Club](https://www.biorxiv.org/content/10.1101/2024.09.18.613708v1.full)|
 | 05/02/2025  | No meeting | |
 | 05/09/2025  | Shreya | Research Updates |
 | 05/16/2025  | Sri & Fangwei | Journal Club |
