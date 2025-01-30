@@ -1,8 +1,6 @@
 ## Environment setup (For Python)
 
-While we normally use conda to set up the environment with a YAML file, here we need to use mamba as the environment manager to set up. 
-
-Here is the detailed link for support:
+We need to use mamba as the environment manager to set up on SOL/Phoenix (similar to conda). Here is the detailed link for support:
 
 [Environment Setup Guide](https://asurc.atlassian.net/wiki/spaces/KESC/pages/1914667538/Managing+Python+Modules+Through+the+Mamba+Environment+Manager)
 
