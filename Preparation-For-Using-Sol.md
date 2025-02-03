@@ -1,4 +1,4 @@
-## Check out these useful lecture [slides](https://docs.google.com/presentation/d/1u3fNjiD02_Z8vkhj7_6EnbDamEbxM29s/edit?usp=sharing&ouid=113294562717776911064&rtpof=true&sd=true) on this topic. 
+## Check out this useful lecture [slides](https://docs.google.com/presentation/d/1u3fNjiD02_Z8vkhj7_6EnbDamEbxM29s/edit?usp=sharing&ouid=113294562717776911064&rtpof=true&sd=true) on this topic. 
 
 ## Get an Account on the ASU Supercomputers
 [How to request an account for using Sol Supercomputer](https://asurc.atlassian.net/wiki/spaces/RC/pages/1905066080/Getting+Access+to+the+ASU+Supercomputers)
