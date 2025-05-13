@@ -20,9 +20,9 @@ Welcome to the Jiang Lab wiki!
 | 04/25/2025  | Rosalie & Corrine | [Journal Club](https://www.biorxiv.org/content/10.1101/2024.09.18.613708v1.full)|
 | 05/02/2025  | No meeting | |
 | 05/09/2025  | Shreya | Research Updates |
-| 05/16/2025  | Sri & Fangwei | Journal Club |
-| 05/23/2025  | Valeria | Research Updates |
-| 05/30/2025  | Arin | Research Updates |
+| 05/16/2025  | Valeria | [Journal Club](https://academic.oup.com/genetics/article/229/4/iyaf026/8037412)|
+| 05/23/2025  | Valeria & Arin | Research Updates |
+
 
 
 
