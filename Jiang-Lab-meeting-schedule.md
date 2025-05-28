@@ -1,5 +1,24 @@
 Welcome to the Jiang Lab wiki!
 
+2025 Summer Lab meeting schedule
+We will spend the first few weeks discussing Graham Coop's [population genetics notes](https://github.com/cooplab/popgen-notes/releases/download/v1.2/minicoop.pdf).
+
+| Date     | Presenter | Type | 
+| ----------- | ----------- | ----------- |
+| 05/30/2025  | Brenda, Valeria  | PopGen Book Club, Chp 1-2 |
+| 06/06/2025  | Arin, Jacob  | PopGen Book Club, Chp 3 |
+| 06/13/2025  | Rosalie, CP  | PopGen Book Club, Chp 4 |
+| 06/20/2025  | Ben  | Ben's short presentation + Round table discussion |
+| 06/27/2025  | Brianna, Jacob   | PopGen Book Club, Chp 5|
+| 07/04/2025  | No lab meeting  | |
+| 07/11/2025  | Tyler, Brianna  | PopGen Book Club, Chp 6|
+| 07/18/2025  | Arin, Cian   | Journal Club|
+| 07/25/2025  | Round table   | |
+| 08/01/2025  | Ben  | Ben's practice talk|
+| 08/08/2025  |  Tyler, Rosalie | Journal Club |
+| 08/15/2025  | Round table  ||
+
+
 2025 Spring Lab meeting schedule
 | Date     | Presenter | Type | 
 | ----------- | ----------- | ----------- |
