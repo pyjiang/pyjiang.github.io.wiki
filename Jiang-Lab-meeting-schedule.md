@@ -1,6 +1,7 @@
 Welcome to the Jiang Lab wiki!
 
 2025 Summer Lab meeting schedule
+
 We will spend the first few weeks discussing Graham Coop's [population genetics notes](https://github.com/cooplab/popgen-notes/releases/download/v1.2/minicoop.pdf).
 
 | Date     | Presenter | Type | 
