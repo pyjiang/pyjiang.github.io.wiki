@@ -1,5 +1,28 @@
 Welcome to the Jiang Lab wiki!
 
+2025 Fall Lab meeting schedule
+
+| Date     | Presenter | Type | 
+| ----------- | ----------- | ----------- |
+| 08/25/2025  | PJ & VI & CP   | Lab expectations and safety |
+| 09/01/2025  | No lab meeting  |  |
+| 09/08/2025  | Tyler  | Research Updates |
+| 09/15/2025  | Brianna & Indu  | [Journal Club](https://www.cell.com/current-biology/fulltext/S0960-9822%2825%2900954-6) |
+| 09/22/2025  | Valeria   | Research Updates |
+| 10/06/2025  | Arin  | Research Updates|
+| 10/13/2025  | Tyler & Arin  | Journal Club|
+| 10/20/2025  | Cian & Jacob   | Research Updates |
+| 10/27/2025  | Rosalie & Shreya   | Journal Club|
+| 11/03/2025  | No lab meeting   | |
+| 11/10/2025  | Shreya & Brianna  | Research Updates |
+| 11/17/2025  | Sri | Research Updates|
+| 11/24/2025  | Indu & CP | Research Updates|
+| 12/01/2025  | Rosalie | Research Updates |
+| 12/08/2025  | Jacob & CP | Journal Club |
+| 12/15/2025  | round table| |
+
+
+
 2025 Summer Lab meeting schedule
 
 We will spend the first few weeks discussing Graham Coop's [population genetics notes](https://github.com/cooplab/popgen-notes/releases/download/v1.2/minicoop.pdf).
