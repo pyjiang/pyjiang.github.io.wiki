@@ -36,11 +36,11 @@ We will spend the first few weeks discussing Graham Coop's [population genetics 
 | 06/27/2025  | Brianna, Jacob   | PopGen Book Club, Chp 5|
 | 07/04/2025  | No lab meeting  | |
 | 07/11/2025  | Tyler, Brianna  | PopGen Book Club, Chp 6|
-| 07/18/2025  | Arin, Cian   | Journal Club|
+| 07/18/2025  | Arin, Cian   | [Journal Club](https://academic.oup.com/mbe/article/41/6/msae113/7691845)|
 | 07/25/2025  | Round table   | |
 | 08/01/2025  | Ben  | Ben's practice talk|
 | 08/08/2025  | No lab meeting  |  |
-| 08/15/2025  | Tyler, Rosalie  |Journal Club|
+| 08/15/2025  | Tyler, Rosalie  |[Journal Club](https://research.arcadiascience.com/pub/result-ecoli-amr-popgen-genomic-prediction/release/2/)|
 
 
 2025 Spring Lab meeting schedule
