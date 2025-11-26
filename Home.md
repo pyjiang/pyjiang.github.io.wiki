@@ -1,14 +1,14 @@
-Welcome to Jiang Lab wiki!
+Welcome to the Jiang Lab wiki!
 
 ## For newcomers:
-- We have a lab-wide Dropbox folder to share important documentation (mostly wet lab). Please contact Corrine to get (read) access. We save presentation slides from each week there. 
+- We have a lab-wide Dropbox folder to share important documentation (mostly wet lab). Please contact Valeria to get (read) access. We save presentation slides from each week there. 
 - We have a lab Google calendar and an email list. Please contact Valeria to get access.
 - We use Slack for most of our daily communication. Please contact Dr. Jiang to add to our Slack channel. 
-- Need to request door access from departmental admin through Dr. Jiang. 
+- Need to request door access from the departmental admin. 
 
 ## For wet-lab research:
-- Please receive proper training from Corrine or Valeria before starting. 
-- We use [benchling](https://www.benchling.com/) to take notes for experiments. 
+- Please receive proper training from Valeria before starting. 
+- We use [benchling](https://www.benchling.com/) to take notes for experiments. Please get an account and join "Jiang Lab ASU". 
 
 ## Lab info on the wiki:
 
