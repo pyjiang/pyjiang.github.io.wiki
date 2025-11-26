@@ -1,7 +1,7 @@
 Welcome to the Jiang Lab wiki!
 
 ## For newcomers:
-- We have a lab-wide Dropbox folder to share important documentation (mostly wet lab). Please contact Valeria to get (read) access. We save presentation slides from each week there. 
+- We have a lab-wide Dropbox folder to share important documentation (mostly wet lab). Please contact Valeria to get (read) access. We save presentation slides from each week there. Please send your presentation slides to Valeria upon finishing. 
 - We have a lab Google calendar and an email list. Please contact Valeria to get access.
 - We use Slack for most of our daily communication. Please contact Dr. Jiang to add to our Slack channel. 
 - Need to request door access from the departmental admin. 
