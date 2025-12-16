@@ -10,16 +10,16 @@ Welcome to the Jiang Lab wiki!
 | 09/15/2025  | Brianna & Indu  | [Journal Club](https://www.cell.com/current-biology/fulltext/S0960-9822%2825%2900954-6) |
 | 09/22/2025  | Valeria   | Research Updates |
 | 10/06/2025  | Arin  | Research Updates|
-| 10/13/2025  | Tyler & Arin  | Journal Club|
+| 10/13/2025  | Tyler & Arin  | [Journal Club](https://www.cell.com/cell/fulltext/S0092-8674(24)01332-1)|
 | 10/20/2025  | Cian & Jacob   | Research Updates |
-| 10/27/2025  | Rosalie & Shreya   | Journal Club|
+| 10/27/2025  | Rosalie & Shreya   | [Journal Club](https://www.biorxiv.org/content/10.1101/2025.03.15.643480v1.full)|
 | 11/03/2025  | No lab meeting   | |
-| 11/10/2025  | Shreya & Brianna  | Research Updates |
+| 11/10/2025  | Brianna  | Research Updates |
 | 11/17/2025  | Sri | Research Updates|
-| 11/24/2025  | Indu & CP | Research Updates|
+| 11/24/2025  | Indu | Research Updates|
 | 12/01/2025  | Rosalie | Research Updates |
-| 12/08/2025  | Jacob & CP | Journal Club |
-| 12/15/2025  | round table| |
+| 12/08/2025  | No lab meeting |  |
+| 12/15/2025  | Jacob & round table| [Journal Club](https://www.biorxiv.org/content/10.1101/2025.05.07.652616v1)|
 
 
 
