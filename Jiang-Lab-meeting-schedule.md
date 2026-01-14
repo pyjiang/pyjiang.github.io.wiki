@@ -1,5 +1,28 @@
 Welcome to the Jiang Lab wiki!
 
+2026 Spring Lab meeting schedule
+| Date     | Presenter | Type | 
+| ----------- | ----------- | ----------- |
+| 01/07/2026  | N/A  | Coffee Hour |
+| 01/14/2026  | Joey | Research Updates  |
+| 01/21/2026  | Valeria & Arin | [Journal Club](https://www.nature.com/articles/s41467-025-59750-x)|
+| 01/28/2026  | Valeria  | Research Updates |
+| 02/04/2026  | N/A  | Coffee Hour |
+| 02/11/2026  | TBD  | Research Updates|
+| 02/18/2026  | Rosalie  | Journal Club|
+| 02/25/2026  | Arin | Research Updates |
+| 03/04/2026  | N/A    | Coffee Hour|
+| 03/11/2026  | No lab meeting   | |
+| 03/18/2026  | Rosalie & Jacob  | Research Updates |
+| 03/25/2026  | Indu & Tyler| [Journal Club](https://academic.oup.com/mbe/article/42/10/msaf252/8275820)|
+| 04/01/2026  | Indu &Sri | Research Updates|
+| 04/08/2025  | N/A | Coffee Hour|
+| 04/15/2026  | Valeria & Arin | CME presentation prep |
+| 04/22/2026  | Sri&Jacob |Journal Club |
+| 04/29/2026  | Tyler |Research Updates |
+| 05/06/2026  | N/A|Coffee Hour|
+
+
 2025 Fall Lab meeting schedule
 
 | Date     | Presenter | Type | 
